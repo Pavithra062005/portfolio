@@ -1,19 +1,20 @@
 import React from 'react'
-import { motion } from 'framer-motion'
+import { education } from '../data'
 
 export default function Education(){
   return (
-    <section id="education" className="mt-8">
-      <motion.div className="glass p-6 rounded-2xl"
-        initial={{opacity:0}}
-        whileInView={{opacity:1}}
-        transition={{duration:0.5}}>
-        <h3 className="text-xl font-semibold">Education</h3>
-        <div className="mt-3">
-          <p className="font-medium">B.Tech Computer Science and Engineering</p>
-          <p className="text-sm">Sri Venkateshwaraa College of Engineering and Technology — Final Year</p>
-        </div>
-      </motion.div>
+    <section id="education" className="mb-8">
+      <h2 className="section-title">Education</h2>
+      <div className="space-y-4">
+        {education.map((edu, index) => (
+          <div key={index} className="border-l-4 border-blue-600 pl-4">
+            <h3 className="font-semibold text-lg">{edu.degree}</h3>
+            <p className="text-gray-600">{edu.institution}</p>
+            <p className="text-sm text-gray-500">{edu.period} • {edu.location}</p>
+            <p className="text-sm font-medium text-blue-700">{edu.cgpa ? `CGPA: ${edu.cgpa}` : `Percentage: ${edu.percentage}`}</p>
+          </div>
+        ))}
+      </div>
     </section>
   )
 }

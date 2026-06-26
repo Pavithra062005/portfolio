@@ -2,28 +2,35 @@
 @tailwind components;
 @tailwind utilities;
 
-:root{
-  --bg:#0b1220;
-  --glass: rgba(255,255,255,0.06);
+:root {
+  --bg-primary: #0B1220;
+  --accent: #8B5CF6;
 }
 
-body{
-  @apply bg-gradient-to-b from-[#061428] via-[#0b1530] to-[#1b1136] text-white antialiased;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ffffff;
+  background-color: var(--bg-primary);
 }
 
-.glass{
-  background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-  backdrop-filter: blur(8px) saturate(120%);
-  border: 1px solid rgba(255,255,255,0.06);
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
 }
 
-.container{
-  max-width: 1100px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(139, 92, 246, 0.3);
 }
 
-a{ color: inherit }
+.purple-glow {
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+}
+
+html {
+  scroll-behavior: smooth;
+}

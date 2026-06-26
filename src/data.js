@@ -1,41 +1,119 @@
 export const siteMeta = {
   name: 'K. Pavithra',
-  title: 'Final Year B.Tech Computer Science Engineering Student',
-  college: 'Sri Venkateshwaraa College of Engineering and Technology',
-  tagline: 'Passionate Computer Science student focused on web development, AI-driven solutions, and innovative software applications.'
+  title: 'Full Stack Developer | CSE Student',
+  subtitle: 'Hello, I\'m',
+  summary: 'Final-year Computer Science Engineering student with strong programming and web development skills. Passionate about creating innovative software solutions and continuously learning new technologies.',
+  contact: {
+    phone: '+91 8838125042',
+    email: 'kpavi8989@gmail.com',
+    location: 'Puducherry',
+    linkedin: '#',
+    github: '#',
+    leetcode: '#'
+  }
 }
 
+export const about = {
+  aboutMe: 'Final-year Computer Science Engineering student with strong programming and web development skills. Passionate about creating innovative software solutions and continuously learning new technologies.',
+  careerObjective: 'To secure a challenging position where I can contribute technical skills and grow professionally.',
+  strengths: ['Problem Solving', 'Quick Learner', 'Teamwork', 'Communication', 'Time Management'],
+  interests: ['Web Development', 'UI/UX Design', 'Problem Solving', 'Exploring New Technologies']
+}
+
+export const education = [
+  {
+    degree: 'B.Tech Computer Science and Engineering',
+    institution: 'Sri Venkateshwaraa College of Engineering and Technology',
+    period: '2022–2026'
+  },
+  {
+    degree: 'Higher Secondary Education',
+    institution: 'Jaycees Matriculation Higher Secondary School',
+    period: '2020–2022'
+  },
+  {
+    degree: 'Secondary Education',
+    institution: 'Jaycees Matriculation Higher Secondary School',
+    period: '2018–2020'
+  }
+]
+
 export const skills = {
-  languages: ['Java','Python','JavaScript','C'],
-  frontend: ['HTML','CSS','React.js','Bootstrap','Tailwind CSS'],
-  backend: ['Node.js','Express.js'],
-  database: ['MongoDB','MySQL'],
-  tools: ['Git','GitHub','VS Code']
+  programming: ['Java', 'Python', 'JavaScript'],
+  web: ['HTML', 'CSS', 'React.js', 'Node.js', 'Tailwind CSS'],
+  database: ['MySQL', 'MongoDB'],
+  tools: ['Git', 'GitHub', 'VS Code', 'Postman'],
+  core: ['Data Structures', 'OOPs', 'DBMS', 'Operating Systems', 'Software Engineering']
 }
 
 export const projects = [
   {
-    title: 'CivicChain',
-    desc: 'A blockchain-based civic complaint management system that allows citizens to submit complaints securely while ensuring transparency and accountability.'
+    title: 'Civic Chain',
+    description: 'A decentralized platform for transparent citizen issue reporting and resolution tracking.',
+    technologies: ['React.js', 'Node.js', 'MongoDB'],
+    role: 'Frontend Developer',
+    features: [
+      'Real-time complaint tracking',
+      'Admin dashboard',
+      'Transparent resolution system'
+    ]
   },
   {
-    title: 'Smart Bus Tracking System',
-    desc: 'A real-time bus tracking application that helps users monitor bus locations and estimated arrival times using GPS technology.'
+    title: 'Bus Tracking System',
+    description: 'Real-time bus tracking platform with route monitoring and estimated arrival times.',
+    technologies: ['React.js', 'Node.js', 'MongoDB'],
+    role: 'Frontend Developer',
+    features: [
+      'GPS-based tracking',
+      'Route optimization',
+      'Real-time updates'
+    ]
   },
   {
-    title: 'AI Powered Solution',
-    desc: 'An innovative AI-based solution presented during the Expo Demo Day for AI and Industry 4.0 Prototypes.'
+    title: 'Portfolio Website',
+    description: 'Personal portfolio showcasing projects, skills, certifications, and achievements.',
+    technologies: ['React.js', 'Tailwind CSS'],
+    role: 'Frontend Developer',
+    features: [
+      'Responsive design',
+      'Modern UI/UX',
+      'Smooth animations'
+    ]
   }
 ]
 
+export const internships = [
+  {
+    title: 'Full Stack Developer Intern',
+    company: 'AssistLana',
+    period: 'January 2026 – February 2026',
+    responsibilities: [
+      'Developed responsive web pages',
+      'Improved UI components',
+      'Collaborated in project delivery',
+      'Built React applications',
+      'Implemented features',
+      'Optimized performance'
+    ]
+  }
+]
+
+export const achievements = [
+  'First Prize for Civic Chain at AI Powered Solution Expo',
+  'Participated in HackIndia 2026',
+  'Project Expo Recognition'
+]
+
 export const certifications = [
-  'Participant – Tech Front Technical Conference, Puduvai Youth Fest 2026',
-  "Participant – HackIndia 2026 (India's Biggest Web3 & AI Hackathon)",
-  'Presenter – AI Powered Solution, Expo Demo Day for AI / Industry 4.0 Prototypes'
+  'MongoDB Certification',
+  'Full Stack Web Development',
+  'React.js Certification',
+  'Java Certification'
 ]
 
 export const timeline = [
-  {year: '2026', title: 'Final Year', desc: 'B.Tech Computer Science and Engineering - Sri Venkateshwaraa College of Engineering and Technology'},
-  {year: '2026', title: 'Expo Demo Day', desc: 'Presented AI Powered Solution'},
-  {year: '2026', title: 'HackIndia', desc: "Participant - HackIndia 2026"}
+  { year: '2023', title: 'Started B.Tech Journey' },
+  { year: '2024', title: 'Learned Web Development' },
+  { year: '2025', title: 'Built Major Projects' },
+  { year: '2026', title: 'Won Project Expo' }
 ]

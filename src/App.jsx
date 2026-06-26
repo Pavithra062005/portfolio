@@ -2,27 +2,25 @@ import React from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
-import Education from './components/Education'
-import Skills from './components/Skills'
+import EducationSkills from './components/EducationSkills'
 import Projects from './components/Projects'
-import Timeline from './components/Timeline'
+import Internships from './components/Internships'
+import AchievementsCertifications from './components/AchievementsCertifications'
 import Contact from './components/Contact'
-import Footer from './components/Footer'
 
 export default function App(){
   return (
-    <div>
+    <div className="min-h-screen bg-[#0B1220]">
       <Navbar />
-      <main className="container mx-auto py-12">
+      <main className="w-[95%] mx-auto pt-20">
         <Hero />
         <About />
-        <Education />
-        <Skills />
+        <EducationSkills />
         <Projects />
-        <Timeline />
+        <Internships />
+        <AchievementsCertifications />
         <Contact />
       </main>
-      <Footer />
     </div>
   )
 }

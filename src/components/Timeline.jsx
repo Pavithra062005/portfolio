@@ -1,26 +1,28 @@
 import React from 'react'
-import { timeline, certifications } from '../data'
+import { motion } from 'framer-motion'
+import { timeline } from '../data'
 
 export default function Timeline(){
   return (
-    <section id="timeline" className="mt-8">
-      <div className="glass p-6 rounded-2xl">
-        <h3 className="text-xl font-semibold">Experience & Achievements</h3>
-        <div className="mt-6 border-l border-white/10 pl-4">
-          {timeline.map(item => (
-            <div key={item.year} className="mb-6">
-              <div className="text-sm text-accent font-medium">{item.year}</div>
-              <div className="font-medium">{item.title}</div>
-              <div className="text-sm text-gray-200">{item.desc}</div>
+    <section id="timeline" className="py-16">
+      <h2 className="text-3xl font-bold text-white mb-8">Journey Timeline</h2>
+      <motion.div 
+        initial={{opacity: 0, y: 20}}
+        whileInView={{opacity: 1, y: 0}}
+        viewport={{once: true}}
+        transition={{duration: 0.5}}
+        className="glass-card p-8">
+        <div className="flex flex-wrap justify-between gap-8">
+          {timeline.map((item, index) => (
+            <div key={index} className="flex-1 min-w-[200px] text-center">
+              <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-[#8B5CF6] flex items-center justify-center">
+                <span className="text-white font-bold text-lg">{item.year}</span>
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2">{item.title}</h3>
             </div>
           ))}
         </div>
-
-        <h4 className="mt-6 font-semibold">Certifications & Achievements</h4>
-        <ul className="mt-2 list-disc pl-5 text-sm">
-          {certifications.map(c=> <li key={c}>{c}</li>)}
-        </ul>
-      </div>
+      </motion.div>
     </section>
   )
 }
